@@ -4,6 +4,12 @@ Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduct
 
 ## Setup
 
+Node.js and pnpm versions are managed by [mise](https://mise.jdx.dev/getting-started.html). Install them with:
+
+```bash
+mise trust && mise install
+```
+
 Make sure to install dependencies:
 
 ```bash
