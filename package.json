@@ -22,9 +22,9 @@
     "@unocss/nuxt": "^66.15.0",
     "@unocss/preset-web-fonts": "^66.15.0",
     "@unocss/preset-wind4": "^66.15.0",
-    "css-media-splitter": "^0.2.9",
     "eslint": "^10.17.0",
     "npm-check-updates": "^23.1.1",
+    "nuxt-css-splitter": "^0.4.0",
     "typescript": "^6.0.3",
     "unocss": "^66.15.0"
   },
