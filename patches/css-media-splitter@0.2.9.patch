@@ -1,0 +1,33 @@
+diff --git a/dist/chunk-JRQKGD6X.js b/dist/chunk-JRQKGD6X.js
+index 0a08a729695b477a07ba59a484aae8e1617dbfbb..762df562e9534f3f57f052d7683834eecb5829f6 100644
+--- a/dist/chunk-JRQKGD6X.js
++++ b/dist/chunk-JRQKGD6X.js
+@@ -110,19 +110,26 @@ var nuxt_module_default = defineNuxtModule({
+         const distDir = path2.resolve(nuxt.options.rootDir, ".output", "public");
+         const potentialRendererPaths = [
+           path2.join(SERVER_CHUNKS_DIR, "routes", "renderer.mjs"),
+-          path2.join(SERVER_CHUNKS_DIR, "handlers", "renderer.mjs")
++          path2.join(SERVER_CHUNKS_DIR, "handlers", "renderer.mjs"),
++          // Nuxt >= 4.6 bundles `appHead` into the nitro chunk
++          path2.join(SERVER_CHUNKS_DIR, "nitro", "nitro.mjs")
+         ];
+         let renderer = "";
+         let rendererPath = "";
+         for await (const chunkPath of potentialRendererPaths) {
+           try {
+-            renderer = await file.read.plain(chunkPath);
++            const chunk = await file.read.plain(chunkPath);
++            if (!chunk.includes(JSON.stringify(MANIFEST_REPLACER)))
++              continue;
++            renderer = chunk;
+             rendererPath = chunkPath;
+             break;
+           } catch {
+             continue;
+           }
+         }
++        if (!rendererPath)
++          throw new Error(`[${LIB_NAME}] loader placeholder not found in the server bundle: split media CSS would never be loaded`);
+         renderer = renderer.replace(
+           JSON.stringify(MANIFEST_REPLACER),
+           JSON.stringify({

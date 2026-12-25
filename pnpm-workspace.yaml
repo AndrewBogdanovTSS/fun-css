@@ -2,3 +2,5 @@ onlyBuiltDependencies:
   - '@parcel/watcher'
   - esbuild
   - unrs-resolver
+patchedDependencies:
+  css-media-splitter@0.2.9: patches/css-media-splitter@0.2.9.patch

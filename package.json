@@ -12,25 +12,25 @@
     "ncu": "npm-check-updates --interactive --format group"
   },
   "dependencies": {
-    "@nuxt/eslint": "1.10.0",
-    "nuxt": "^3.20.1",
-    "vue": "^3.5.24",
-    "vue-router": "^4.6.3"
+    "@nuxt/eslint": "1.17.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@unocss/eslint-config": "^66.5.6",
-    "@unocss/nuxt": "^66.5.6",
-    "@unocss/preset-web-fonts": "^66.5.6",
-    "@unocss/preset-wind4": "^66.5.6",
+    "@unocss/eslint-config": "^66.15.0",
+    "@unocss/nuxt": "^66.15.0",
+    "@unocss/preset-web-fonts": "^66.15.0",
+    "@unocss/preset-wind4": "^66.15.0",
     "css-media-splitter": "^0.2.9",
-    "eslint": "^9.39.1",
-    "npm-check-updates": "^19.1.2",
-    "typescript": "^5.9.3",
-    "unocss": "^66.5.6"
+    "eslint": "^10.17.0",
+    "npm-check-updates": "^23.1.1",
+    "typescript": "^6.0.3",
+    "unocss": "^66.15.0"
   },
-  "packageManager": "pnpm@10.22.0",
+  "packageManager": "pnpm@10.34.10",
   "volta": {
-    "node": "24.11.1",
-    "pnpm": "10.22.0"
+    "node": "24.24.0",
+    "pnpm": "10.34.10"
   }
 }
